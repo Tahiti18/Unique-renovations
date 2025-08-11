@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Renovations - Local Expertise Hub | Fallbrook Permits & Specialties | Gabe Evaristo</title>
+    <meta name="description" content="Comprehensive local expertise for Fallbrook renovations - county permits, wildfire-safe construction, rural infrastructure, and neighborhood specializations by master craftsman Gabe Evaristo.">
+    <meta name="keywords" content="Fallbrook contractor, San Diego County permits, wildfire construction, rural infrastructure, estate properties, vineyard homes, Gabe Evaristo">
+    
+    <!-- External Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <style>
+        /* Brand Colors & Typography */
+        .playfair { font-family: 'Playfair Display', serif; }
+        .inter { font-family: 'Inter', sans-serif; }
+        
+        .playfair-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .teal-bg { background-color: #2C5F5F; }
+        .gold-accent { color: #D4AF37; }
+        .teal-text { color: #2C5F5F; }
+        .charcoal-text { color: #2C3E50; }
+        
+        .btn-teal {
+            background: linear-gradient(135deg, #2C5F5F, #1E4545);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(44, 95, 95, 0.3);
+        }
+        .btn-teal:hover {
+            background: linear-gradient(135deg, #1E4545, #2C5F5F);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(44, 95, 95, 0.4);
+        }
+        
+        /* Navigation */
+        .nav-sticky {
+            background-color: #2C5F5F;
+            border-bottom: 2px solid #D4AF37;
+            height: 80px;
+        }
+        
+        /* Dropdown Menu */
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 250px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 2px solid #D4AF37;
+            z-index: 1000;
+        }
+        .dropdown-menu a {
+            display: block;
+            padding: 12px 20px;
+            color: #2C5F5F;
+            text-decoration: none;
+            border-bottom: 1px solid #f1f1f1;
+            transition: all 0.3s ease;
+        }
+        .dropdown-menu a:hover {
+            background: #f8f9fa;
+            color: #D4AF37;
+            padding-left: 25px;
+        }
+        
+        /* Language Toggle */
+        .language-toggle {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 25px;
+            padding: 8px;
+        }
+        
+        .language-toggle button {
+            padding: 10px 18px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+            border: 2px solid transparent;
+        }
+        
+        .language-toggle button.active {
+            background: #D4AF37;
+            color: white;
+        }
+        
+        /* Micro-page Containers */
+        .micropage {
+            display: none;
+            min-height: 100vh;
+        }
+        .micropage.active {
+            display: block;
+        }
+        
+        /* Enhanced Raised Boxes */
+        .raised-box {
+            border: 2px solid rgba(44, 95, 95, 0.2);
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            position: relative;
+        }
+        .raised-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #2C5F5F, #D4AF37);
+            border-radius: 10px 10px 0 0;
+        }
+        
+        /* Enhanced Content Cards */
+        .content-card {
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            border: 2px solid rgba(44, 95, 95, 0.15);
+            transition: all 0.3s ease;
+            background: linear-gradient(145deg, #ffffff, #f9fafb);
+            cursor: pointer;
+            position: relative;
+        }
+        .content-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+            background: linear-gradient(180deg, #2C5F5F, #D4AF37);
+            border-radius: 16px 0 0 16px;
+        }
+        .content-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        
+        /* Enhanced Back Button */
+        .back-btn {
+            background: linear-gradient(135deg, #D4AF37, #B8941F);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+            border: 2px solid transparent;
+        }
+        .back-btn:hover {
+            background: linear-gradient(135deg, #B8941F, #D4AF37);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.4);
+            border-color: rgba(44, 95, 95, 0.2);
+        }
+        
+        /* Image Optimization */
+        .section-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid rgba(44, 95, 95, 0.1);
+        }
+        
+        .dual-image-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Case Study Boxes */
+        .case-study-box {
+            background: linear-gradient(135deg, #2C5F5F, #1E4545);
+            color: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 6px 16px rgba(44, 95, 95, 0.3);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(212, 175, 55, 0.05));
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-left: 6px solid #D4AF37;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-sticky { height: 70px; }
+            .section-image { height: 200px; }
+            .dual-image-container { grid-template-columns: 1fr; }
+            .desktop-menu { display: none; }
+            .mobile-menu { display: block; }
+        }
+        
+        .mobile-menu {
+            display: none;
+        }
+    </style>
+</head>
+<body class="inter bg-gray-50">
+    <!-- Navigation -->
+    <nav class="nav-sticky fixed w-full top-0 z-50 flex items-center" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center flex-shrink-0">
+                    <h1 class="playfair text-xl font-bold text-white tracking-wider playfair-shadow">UNIQUE RENOVATIONS</h1>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-6 desktop-menu flex-grow justify-center ml-8">
+                    <a href="#home" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Go to home section">Home</a>
+                    <a href="#about" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Learn about Gabe">About Gabe</a>
+                    <div class="dropdown relative">
+                        <a href="#services" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors flex items-center focus:ring-2 focus:ring-yellow-300 rounded" aria-haspopup="menu" aria-expanded="false">
+                            Services <i class="fas fa-chevron-down ml-1 text-sm" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu" role="menu">
+                            <a href="#kitchen-remodeling" class="inter" role="menuitem">Kitchen Remodeling</a>
+                            <a href="#bathroom-renovations" class="inter" role="menuitem">Bathroom Renovations</a>
+                            <a href="#custom-outdoor-living" class="inter" role="menuitem">Custom Outdoor Living</a>
+                            <a href="#home-additions" class="inter" role="menuitem">Home Additions</a>
+                            <a href="#built-in-cabinetry" class="inter" role="menuitem">Built-in Cabinetry</a>
+                            <a href="#whole-home-remodels" class="inter" role="menuitem">Whole Home Remodels</a>
+                            <hr class="border-gray-200" role="separator">
+                            <a href="#services" class="inter font-medium" role="menuitem">View Our Services</a>
+                        </div>
+                    </div>
+                    <a href="#portfolio" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors focus:ring-2 focus:ring-yellow-300 rounded" aria-label="View our portfolio">Portfolio</a>
+                    <a href="#process" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Learn about our process">Process</a>
+                    <a href="#contact" class="playfair text-white hover:text-yellow-300 px-3 py-2 text-lg font-medium transition-colors focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Contact us">Contact</a>
+                </div>
+
+                <div class="language-toggle hidden md:flex ml-auto" role="group" aria-label="Language selection">
+                    <button onclick="toggleLanguage('en')" id="btn-en" class="active text-white text-sm focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Switch to English">EN</button>
+                    <button onclick="toggleLanguage('es')" id="btn-es" class="text-white text-sm focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Cambiar a Español">ES</button>
+                </div>
+
+                <div class="md:hidden mobile-menu">
+                    <button id="mobile-menu-button" class="text-white hover:text-yellow-300 p-2 focus:ring-2 focus:ring-yellow-300 rounded" aria-label="Open mobile menu" aria-expanded="false">
+                        <i class="fas fa-bars text-xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu-dropdown" class="md:hidden hidden bg-gray-800 border-t border-yellow-400 absolute top-full w-full" role="menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">Home</a>
+                <a href="#about" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">About Gabe</a>
+                <a href="#services" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">Services</a>
+                <a href="#portfolio" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">Portfolio</a>
+                <a href="#process" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">Process</a>
+                <a href="#contact" class="playfair text-white hover:text-yellow-300 block px-3 py-2 text-base font-medium rounded focus:ring-2 focus:ring-yellow-300" role="menuitem">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Hub Page -->
+    <div id="hub" class="micropage pt-24 pb-12 active">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <h1 class="playfair text-4xl md:text-6xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Local Expertise Hub" data-es="Centro de Experiencia Local">Local Expertise Hub</h1>
+                <p class="inter text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed" data-en="Comprehensive local knowledge for Fallbrook and North San Diego County renovations - from county permits to neighborhood specializations." data-es="Conocimiento local integral para renovaciones en Fallbrook y el Norte del Condado de San Diego - desde permisos del condado hasta especializaciones de vecindario.">Comprehensive local knowledge for Fallbrook and North San Diego County renovations - from county permits to neighborhood specializations.</p>
+            </div>
+
+            <!-- Local Specialties Grid -->
+            <div class="mb-20">
+                <h2 class="playfair text-3xl font-bold charcoal-text mb-8 text-center playfair-shadow" data-en="Local Specialties" data-es="Especialidades Locales">Local Specialties</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="content-card bg-white p-6" onclick="showPage('permits')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-file-contract text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="County Permit Services" data-es="Servicios de Permisos del Condado">County Permit Services</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Expert navigation of San Diego County PDS, building permits, septic approvals, and fire department coordination." data-es="Navegación experta del PDS del Condado de San Diego, permisos de construcción, aprobaciones sépticas y coordinación del departamento de bomberos.">Expert navigation of San Diego County PDS, building permits, septic approvals, and fire department coordination.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('wildfire')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-fire-extinguisher text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Wildfire-Safe Construction" data-es="Construcción Resistente a Incendios">Wildfire-Safe Construction</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Class A roofing, ember-resistant materials, and defensible space integration for Very High Fire Hazard Zones." data-es="Techado Clase A, materiales resistentes a brasas e integración de espacio defendible para Zonas de Muy Alto Riesgo de Incendio.">Class A roofing, ember-resistant materials, and defensible space integration for Very High Fire Hazard Zones.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('rural')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-tractor text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Rural Infrastructure" data-es="Infraestructura Rural">Rural Infrastructure</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Well systems, septic design, electrical upgrades, and access solutions for rural properties." data-es="Sistemas de pozos, diseño séptico, actualizaciones eléctricas y soluciones de acceso para propiedades rurales.">Well systems, septic design, electrical upgrades, and access solutions for rural properties.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('estates')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-crown text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Estate Properties" data-es="Propiedades de Finca">Estate Properties</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Large parcel development, agricultural zoning compliance, and luxury amenity integration." data-es="Desarrollo de parcelas grandes, cumplimiento de zonificación agrícola e integración de comodidades de lujo.">Large parcel development, agricultural zoning compliance, and luxury amenity integration.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('vineyard')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-wine-glass-alt text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Vineyard Properties" data-es="Propiedades de Viñedo">Vineyard Properties</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Agricultural conversions, wine storage, tasting rooms, and tourism integration for wine country living." data-es="Conversiones agrícolas, almacenamiento de vino, salas de degustación e integración turística para la vida en el país del vino.">Agricultural conversions, wine storage, tasting rooms, and tourism integration for wine country living.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('materials')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-hammer text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Climate-Appropriate Materials" data-es="Materiales Apropiados para el Clima">Climate-Appropriate Materials</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="UV-resistant finishes, termite protection, moisture control, and energy efficiency for inland Mediterranean climate." data-es="Acabados resistentes a los rayos UV, protección contra termitas, control de humedad y eficiencia energética para el clima mediterráneo interior.">UV-resistant finishes, termite protection, moisture control, and energy efficiency for inland Mediterranean climate.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Learn More" data-es="Saber Más">Learn More</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Neighborhood Specializations -->
+            <div>
+                <h2 class="playfair text-3xl font-bold charcoal-text mb-8 text-center playfair-shadow" data-en="Neighborhood Specializations" data-es="Especializaciones de Vecindario">Neighborhood Specializations</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="content-card bg-white p-6" onclick="showPage('winterwarm')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-mountain text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Winterwarm Hillside Estates" data-es="Fincas de Ladera de Winterwarm">Winterwarm Hillside Estates</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Elevated construction challenges, slope stabilization, grading permits, and panoramic view optimization." data-es="Desafíos de construcción elevada, estabilización de pendientes, permisos de nivelación y optimización de vistas panorámicas.">Elevated construction challenges, slope stabilization, grading permits, and panoramic view optimization.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('deluz')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-barn text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="De Luz Rural Properties" data-es="Propiedades Rurales De Luz">De Luz Rural Properties</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Historic barn conversions, agricultural preservation, large parcel development, and rural infrastructure integration." data-es="Conversiones de graneros históricos, preservación agrícola, desarrollo de parcelas grandes e integración de infraestructura rural.">Historic barn conversions, agricultural preservation, large parcel development, and rural infrastructure integration.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('girdvalley')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-grape-cluster text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Gird Valley Vineyard Homes" data-es="Hogares de Viñedo Gird Valley">Gird Valley Vineyard Homes</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Wine country architecture, valley microclimate design, agricultural integration, and entertainment space optimization." data-es="Arquitectura del país del vino, diseño de microclima del valle, integración agrícola y optimización del espacio de entretenimiento.">Wine country architecture, valley microclimate design, agricultural integration, and entertainment space optimization.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('downtown')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-building text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Downtown Fallbrook" data-es="Centro de Fallbrook">Downtown Fallbrook</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Historic preservation, mixed-use development, infill construction, and community integration projects." data-es="Preservación histórica, desarrollo de uso mixto, construcción de relleno y proyectos de integración comunitaria.">Historic preservation, mixed-use development, infill construction, and community integration projects.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('liveoakpark')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-tree text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Live Oak Park Area" data-es="Área de Live Oak Park">Live Oak Park Area</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Family-friendly designs, community amenities integration, school district considerations, and recreational connectivity." data-es="Diseños familiares, integración de servicios comunitarios, consideraciones del distrito escolar y conectividad recreativa.">Family-friendly designs, community amenities integration, school district considerations, and recreational connectivity.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="content-card bg-white p-6" onclick="showPage('bonsall')">
+                        <div class="mb-4 pl-4">
+                            <i class="fas fa-horse text-3xl gold-accent mb-4"></i>
+                            <h3 class="playfair text-xl font-semibold charcoal-text playfair-shadow" data-en="Bonsall-Adjacent Properties" data-es="Propiedades Adyacentes a Bonsall">Bonsall-Adjacent Properties</h3>
+                        </div>
+                        <div class="pl-4">
+                            <p class="inter text-gray-600 mb-4" data-en="Cross-jurisdictional expertise, equestrian facilities, agricultural buildings, and rural-residential transitions." data-es="Experiencia interjurisdiccional, instalaciones ecuestres, edificios agrícolas y transiciones rural-residenciales.">Cross-jurisdictional expertise, equestrian facilities, agricultural buildings, and rural-residential transitions.</p>
+                            <button class="btn-teal text-white px-4 py-2 rounded-lg text-sm hover:shadow-lg transition-all">
+                                <span data-en="Explore Area" data-es="Explorar Área">Explore Area</span> <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- County Permit Services Page -->
+    <div id="permits" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <img src="https://www.sandiego.gov/sites/default/files/2025-07/dsd-mission-valley.jpg" alt="San Diego County Development Services" class="section-image mb-8">
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="County Permit Services" data-es="Servicios de Permisos del Condado">County Permit Services</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Navigating San Diego County's Planning & Development Services (PDS) system is one of the biggest hurdles for homeowners in unincorporated areas like Fallbrook, De Luz, and Winterwarm. Unique Renovations has over two decades of direct experience shepherding projects from concept to final inspection, ensuring every permit step is handled efficiently and without costly delays." data-es="Navegar el sistema de Servicios de Planificación y Desarrollo (PDS) del Condado de San Diego es uno de los mayores obstáculos para los propietarios en áreas no incorporadas como Fallbrook, De Luz y Winterwarm. Unique Renovations tiene más de dos décadas de experiencia directa guiando proyectos desde el concepto hasta la inspección final, asegurando que cada paso del permiso se maneje eficientemente y sin retrasos costosos.">Navigating San Diego County's Planning & Development Services (PDS) system is one of the biggest hurdles for homeowners in unincorporated areas like Fallbrook, De Luz, and Winterwarm. Unique Renovations has over two decades of direct experience shepherding projects from concept to final inspection, ensuring every permit step is handled efficiently and without costly delays.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Permit Types & Processes" data-es="Tipos de Permisos y Procesos">Permit Types & Processes</h3>
+                        <ul class="inter text-gray-600 space-y-2">
+                            <li data-en="• Building permits (new construction, remodels, additions)" data-es="• Permisos de construcción (nueva construcción, remodelaciones, adiciones)">• Building permits (new construction, remodels, additions)</li>
+                            <li data-en="• Grading permits (cut/fill, slope stabilization)" data-es="• Permisos de nivelación (corte/relleno, estabilización de pendientes)">• Grading permits (cut/fill, slope stabilization)</li>
+                            <li data-en="• Septic system permits (new installation, expansion, repair)" data-es="• Permisos de sistemas sépticos (nueva instalación, expansión, reparación)">• Septic system permits (new installation, expansion, repair)</li>
+                            <li data-en="• Well permits (drilling, abandonment, water quality compliance)" data-es="• Permisos de pozos (perforación, abandono, cumplimiento de calidad del agua)">• Well permits (drilling, abandonment, water quality compliance)</li>
+                            <li data-en="• Agricultural permits (barns, greenhouses, farmworker housing)" data-es="• Permisos agrícolas (graneros, invernaderos, vivienda de trabajadores agrícolas)">• Agricultural permits (barns, greenhouses, farmworker housing)</li>
+                            <li data-en="• Accessory dwelling unit (ADU) permits under state housing mandates" data-es="• Permisos de unidades de vivienda accesoria (ADU) bajo mandatos estatales de vivienda">• Accessory dwelling unit (ADU) permits under state housing mandates</li>
+                        </ul>
+                    </div>
+
+                    <p data-en="All permits are now processed through the County's Citizen Access Portal, which demands precise digital submissions. We prepare architectural drawings, engineering reports, septic layouts, and Title 24 documentation in the required formats, reducing the risk of application rejection. Our familiarity with the portal's quirks means faster approvals." data-es="Todos los permisos ahora se procesan a través del Portal de Acceso Ciudadano del Condado, que exige envíos digitales precisos. Preparamos planos arquitectónicos, informes de ingeniería, diseños sépticos y documentación Title 24 en los formatos requeridos, reduciendo el riesgo de rechazo de la aplicación. Nuestra familiaridad con las peculiaridades del portal significa aprobaciones más rápidas.">All permits are now processed through the County's Citizen Access Portal, which demands precise digital submissions. We prepare architectural drawings, engineering reports, septic layouts, and Title 24 documentation in the required formats, reducing the risk of application rejection. Our familiarity with the portal's quirks means faster approvals.</p>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Case Example" data-es="Ejemplo de Caso">Case Example</h3>
+                        <p data-en="In 2022, we rescued a stalled permit for a 3,800 sq. ft. estate in Gird Valley that had been rejected twice for missing slope analysis and outdated septic reports. Our corrected submission was approved in under 14 days." data-es="En 2022, rescatamos un permiso estancado para una finca de 3,800 pies cuadrados en Gird Valley que había sido rechazado dos veces por análisis de pendientes faltantes e informes sépticos desactualizados. Nuestro envío corregido fue aprobado en menos de 14 días.">In 2022, we rescued a stalled permit for a 3,800 sq. ft. estate in Gird Valley that had been rejected twice for missing slope analysis and outdated septic reports. Our corrected submission was approved in under 14 days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wildfire-Safe Construction Page -->
+    <div id="wildfire" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <img src="https://static.wixstatic.com/media/285977_e48dd343dfc24b3ebf7c5b311501129c~mv2.jpg/v1/fill/w_670,h_446,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/285977_e48dd343dfc24b3ebf7c5b311501129c~mv2.jpg" alt="Fire-Resistant Construction Materials" class="section-image mb-8">
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Wildfire-Safe Construction" data-es="Construcción Resistente a Incendios Forestales">Wildfire-Safe Construction</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Northern San Diego County's Very High Fire Hazard Severity Zones (VHFHSZ) demand a proactive approach to both design and material selection. Unique Renovations implements fire resilience at every stage, exceeding code minimums to protect property and lives." data-es="Las Zonas de Muy Alta Severidad de Riesgo de Incendio (VHFHSZ) del Norte del Condado de San Diego exigen un enfoque proactivo tanto para el diseño como para la selección de materiales. Unique Renovations implementa resistencia al fuego en cada etapa, excediendo los mínimos del código para proteger la propiedad y las vidas.">Northern San Diego County's Very High Fire Hazard Severity Zones (VHFHSZ) demand a proactive approach to both design and material selection. Unique Renovations implements fire resilience at every stage, exceeding code minimums to protect property and lives.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold text-red-800 mb-4 playfair-shadow" data-en="Comprehensive Code Compliance" data-es="Cumplimiento Integral del Código">Comprehensive Code Compliance</h3>
+                        <ul class="text-red-700 space-y-2">
+                            <li data-en="• Class A roofing assemblies with fire-resistant underlayments" data-es="• Ensamblajes de techado Clase A con sustratos resistentes al fuego">• Class A roofing assemblies with fire-resistant underlayments</li>
+                            <li data-en="• Non-combustible siding such as fiber cement or stucco" data-es="• Revestimiento no combustible como cemento de fibra o estuco">• Non-combustible siding such as fiber cement or stucco</li>
+                            <li data-en="• Ember-resistant attic and foundation vents per ASTM E2886" data-es="• Respiraderos de ático y cimientos resistentes a brasas según ASTM E2886">• Ember-resistant attic and foundation vents per ASTM E2886</li>
+                            <li data-en="• Tempered glazing for all exterior windows and doors" data-es="• Vidrio templado para todas las ventanas y puertas exteriores">• Tempered glazing for all exterior windows and doors</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Local Case Insight" data-es="Perspectiva de Caso Local">Local Case Insight</h3>
+                        <p data-en="A Winterwarm property completed in 2023 survived ember showers from a nearby brush fire with zero exterior ignition – a testament to our ember-proofing and site defensible space." data-es="Una propiedad en Winterwarm completada en 2023 sobrevivió a lluvias de brasas de un incendio de maleza cercano con cero ignición exterior – un testimonio de nuestro blindaje contra brasas y espacio defendible del sitio.">A Winterwarm property completed in 2023 survived ember showers from a nearby brush fire with zero exterior ignition – a testament to our ember-proofing and site defensible space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rural Infrastructure Page -->
+    <div id="rural" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <img src="https://www.lakeridgepaving.com/wp-content/uploads/2018/07/Rural-Home-Driveway_Lakeridge-Paving.jpg" alt="Rural Infrastructure Access Road" class="section-image mb-8">
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Rural Infrastructure" data-es="Infraestructura Rural">Rural Infrastructure</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Building in Fallbrook's rural zones requires specialized infrastructure planning that urban builders often overlook. From well systems to septic design, electrical upgrades to access solutions, we handle the unique challenges of rural construction." data-es="Construir en las zonas rurales de Fallbrook requiere planificación de infraestructura especializada que los constructores urbanos a menudo pasan por alto. Desde sistemas de pozos hasta diseño séptico, actualizaciones eléctricas hasta soluciones de acceso, manejamos los desafíos únicos de la construcción rural.">Building in Fallbrook's rural zones requires specialized infrastructure planning that urban builders often overlook. From well systems to septic design, electrical upgrades to access solutions, we handle the unique challenges of rural construction.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold text-blue-800 mb-4 playfair-shadow" data-en="Water Systems" data-es="Sistemas de Agua">Water Systems</h3>
+                        <ul class="text-blue-600 text-sm space-y-1">
+                            <li data-en="• Well drilling permits and coordination" data-es="• Permisos de perforación de pozos y coordinación">• Well drilling permits and coordination</li>
+                            <li data-en="• Water quality testing and compliance" data-es="• Pruebas de calidad del agua y cumplimiento">• Water quality testing and compliance</li>
+                            <li data-en="• Pump and storage system design" data-es="• Diseño de sistemas de bombas y almacenamiento">• Pump and storage system design</li>
+                            <li data-en="• Filtration system integration" data-es="• Integración de sistemas de filtración">• Filtration system integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Case Example" data-es="Ejemplo de Caso">Case Example</h3>
+                        <p data-en="In De Luz, we built a self-sufficient guesthouse powered by solar with propane backup, tied to a well and septic, entirely off-grid while maintaining luxury amenities and county code compliance." data-es="En De Luz, construimos una casa de huéspedes autosuficiente alimentada por energía solar con respaldo de propano, conectada a un pozo y séptico, completamente fuera de la red mientras mantenía comodidades de lujo y cumplimiento del código del condado.">In De Luz, we built a self-sufficient guesthouse powered by solar with propane backup, tied to a well and septic, entirely off-grid while maintaining luxury amenities and county code compliance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Estate Properties Page -->
+    <div id="estates" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <img src="https://photos.zillowstatic.com/fp/25bd3f0abdef3906ff05222bd05e7b14-p_e.jpg" alt="North County Luxury Estate Property" class="section-image mb-8">
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Estate Properties" data-es="Propiedades de Finca">Estate Properties</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="High-value estates demand a balance of luxury amenities and strict code compliance. Setbacks, lot coverage, and grading restrictions vary by zoning. Agricultural parcels may have exemptions for certain outbuildings, but residential wings must meet CBC standards." data-es="Las fincas de alto valor exigen un equilibrio entre comodidades de lujo y cumplimiento estricto del código. Los retiros, la cobertura del lote y las restricciones de nivelación varían según la zonificación. Las parcelas agrícolas pueden tener exenciones para ciertos edificios auxiliares, pero las alas residenciales deben cumplir con los estándares CBC.">High-value estates demand a balance of luxury amenities and strict code compliance. Setbacks, lot coverage, and grading restrictions vary by zoning. Agricultural parcels may have exemptions for certain outbuildings, but residential wings must meet CBC standards.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Large Parcel Regulations" data-es="Regulaciones de Parcelas Grandes">Large Parcel Regulations</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• County-mandated setbacks and height restrictions" data-es="• Retiros y restricciones de altura requeridos por el condado">• County-mandated setbacks and height restrictions</li>
+                            <li data-en="• Land use regulation compliance" data-es="• Cumplimiento de regulaciones de uso de suelo">• Land use regulation compliance</li>
+                            <li data-en="• Agricultural exemption coordination" data-es="• Coordinación de exenciones agrícolas">• Agricultural exemption coordination</li>
+                            <li data-en="• Multi-structure layout planning" data-es="• Planificación de diseño de múltiples estructuras">• Multi-structure layout planning</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Case Example" data-es="Ejemplo de Caso">Case Example</h3>
+                        <p data-en="A 10-acre Bonsall-adjacent estate renovation included a new 5,000 sq. ft. main residence, pool pavilion, and detached casita – all permitted as part of a unified master plan that maximized privacy while respecting agricultural easements." data-es="Una renovación de finca de 10 acres adyacente a Bonsall incluyó una nueva residencia principal de 5,000 pies cuadrados, pabellón de piscina y casita independiente – todo permitido como parte de un plan maestro unificado que maximizó la privacidad mientras respetó las servidumbres agrícolas.">A 10-acre Bonsall-adjacent estate renovation included a new 5,000 sq. ft. main residence, pool pavilion, and detached casita – all permitted as part of a unified master plan that maximized privacy while respecting agricultural easements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vineyard Properties Page -->
+    <div id="vineyard" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_750,q_75,w_1000/v1/clients/napavalley/HALL_Rutherford_Michael_Cuffe__142bd060-a95c-4e13-b8bf-d11305e96ae6.jpg" alt="Wine Cave and Storage" class="section-image">
+                    <img src="https://vineyardandwinerysales.com/wp-content/uploads/2023/07/Tasting-Room-and-bar-california.jpeg" alt="Tasting Room Design" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Vineyard Properties" data-es="Propiedades de Viñedo">Vineyard Properties</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Fallbrook's climate is uniquely suited to grape cultivation, and its vineyard estates require specialized construction knowledge that blends agricultural function with high-end residential design." data-es="El clima de Fallbrook es únicamente adecuado para el cultivo de uva, y sus fincas de viñedos requieren conocimiento de construcción especializado que combina función agrícola con diseño residencial de alta gama.">Fallbrook's climate is uniquely suited to grape cultivation, and its vineyard estates require specialized construction knowledge that blends agricultural function with high-end residential design.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Agricultural Structure Conversions" data-es="Conversiones de Estructuras Agrícolas">Agricultural Structure Conversions</h3>
+                        <p data-en="Many vineyard owners want to repurpose barns, storage sheds, or other agricultural buildings into tasting rooms, event spaces, or high-end storage facilities." data-es="Muchos propietarios de viñedos quieren reutilizar graneros, cobertizos de almacenamiento u otros edificios agrícolas en salas de degustación, espacios para eventos o instalaciones de almacenamiento de alta gama.">Many vineyard owners want to repurpose barns, storage sheds, or other agricultural buildings into tasting rooms, event spaces, or high-end storage facilities.</p>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Example Project" data-es="Proyecto de Ejemplo">Example Project</h3>
+                        <p data-en="A Gird Valley project involved converting an old barn into a 1,200 sq. ft. climate-controlled wine library and adjacent 600 sq. ft. tasting veranda." data-es="Un proyecto en Gird Valley involucró convertir un granero viejo en una biblioteca de vinos de 1,200 pies cuadrados con control de clima y una terraza de degustación adyacente de 600 pies cuadrados.">A Gird Valley project involved converting an old barn into a 1,200 sq. ft. climate-controlled wine library and adjacent 600 sq. ft. tasting veranda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Climate-Appropriate Materials Page -->
+    <div id="materials" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://images.ctfassets.net/dzi2asncd44t/6Ira7BASL4ct8h4b9FW9go/b6507231885af62f083301b196b57d8b/what-is-fiber-cement-siding.jpg" alt="Fiber Cement Siding" class="section-image">
+                    <img src="https://blog.architizer.com/wp-content/uploads/1501181530405North-Knox-Fiber-1.jpg" alt="Climate-Appropriate Construction Materials" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Climate-Appropriate Materials" data-es="Materiales Apropiados para el Clima">Climate-Appropriate Materials</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Fallbrook's inland Mediterranean climate demands construction materials engineered for durability, energy efficiency, and low maintenance." data-es="El clima mediterráneo interior de Fallbrook exige materiales de construcción diseñados para durabilidad, eficiencia energética y bajo mantenimiento.">Fallbrook's inland Mediterranean climate demands construction materials engineered for durability, energy efficiency, and low maintenance.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Energy Efficiency" data-es="Eficiencia Energética">Energy Efficiency</h3>
+                        <p data-en="Title 24 compliance here often means installing high-SHGC windows on north-facing walls for winter warmth, and low-SHGC glazing on west/south exposures to limit summer heat gain." data-es="El cumplimiento de Title 24 aquí a menudo significa instalar ventanas de alto SHGC en paredes orientadas al norte para calor invernal, y vidriado de bajo SHGC en exposiciones oeste/sur para limitar la ganancia de calor veraniego.">Title 24 compliance here often means installing high-SHGC windows on north-facing walls for winter warmth, and low-SHGC glazing on west/south exposures to limit summer heat gain.</p>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Example Application" data-es="Aplicación de Ejemplo">Example Application</h3>
+                        <p data-en="A Vista renovation used fiber cement lap siding, aluminum-clad windows, and reflective standing-seam metal roofing to achieve both fire resistance and long-term weather durability." data-es="Una renovación en Vista utilizó revestimiento de cemento de fibra solapado, ventanas revestidas de aluminio y techado metálico de costura alzada reflectante para lograr tanto resistencia al fuego como durabilidad climática a largo plazo.">A Vista renovation used fiber cement lap siding, aluminum-clad windows, and reflective standing-seam metal roofing to achieve both fire resistance and long-term weather durability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Winterwarm Hillside Estates Page -->
+    <div id="winterwarm" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://ssl.cdn-redfin.com/photo/45/mbphotov3/627/genMid.NDP2407627_2.jpg" alt="Winterwarm Hillside Estate" class="section-image">
+                    <img src="https://photos.zillowstatic.com/fp/478a478ca59cb62edb7aa2da5200ab48-p_e.jpg" alt="Winterwarm Valley Views" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Winterwarm Hillside Estates" data-es="Fincas de Ladera de Winterwarm">Winterwarm Hillside Estates</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Winterwarm's hillside estates present unique engineering and access challenges that require specialized expertise in slope stabilization, grading permits, and fire-safe construction." data-es="Las fincas de ladera de Winterwarm presentan desafíos únicos de ingeniería y acceso que requieren experiencia especializada en estabilización de pendientes, permisos de nivelación y construcción resistente al fuego.">Winterwarm's hillside estates present unique engineering and access challenges that require specialized expertise in slope stabilization, grading permits, and fire-safe construction.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Grading & Soil Stability" data-es="Nivelación y Estabilidad del Suelo">Grading & Soil Stability</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• Soil nails and shotcrete wall construction" data-es="• Construcción de clavos de suelo y paredes de concreto lanzado">• Soil nails and shotcrete wall construction</li>
+                            <li data-en="• Geogrid-reinforced slope solutions" data-es="• Soluciones de pendiente reforzadas con geomalla">• Geogrid-reinforced slope solutions</li>
+                            <li data-en="• Integrated storm drainage systems" data-es="• Sistemas integrados de drenaje de tormentas">• Integrated storm drainage systems</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Technical Project Example" data-es="Ejemplo de Proyecto Técnico">Technical Project Example</h3>
+                        <p data-en="A 2021 Winterwarm build required a 14-ft engineered retaining wall, integrated storm drainage, and a curved driveway with stamped concrete to meet both access and design goals." data-es="Una construcción en Winterwarm de 2021 requirió un muro de contención diseñado de 14 pies, drenaje integrado de tormentas y una entrada curva con concreto estampado para cumplir tanto objetivos de acceso como de diseño.">A 2021 Winterwarm build required a 14-ft engineered retaining wall, integrated storm drainage, and a curved driveway with stamped concrete to meet both access and design goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- De Luz Rural Properties Page -->
+    <div id="deluz" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://images1.loopnet.com/i2/l9l7Cf0WIEzY--mTeW6mV9WaoeLFZwXvVtcJYBc_hA0/112/image.jpg" alt="De Luz Rural Property" class="section-image">
+                    <img src="https://ssl.cdn-redfin.com/photo/45/mbphotov3/516/genMid.OC23097516_0.jpg" alt="De Luz Historic Barn" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="De Luz Rural Properties" data-es="Propiedades Rurales De Luz">De Luz Rural Properties</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Straddling the northern boundary of Fallbrook, De Luz is defined by its large parcels, agricultural production, and historic structures." data-es="Abarcando el límite norte de Fallbrook, De Luz se define por sus parcelas grandes, producción agrícola y estructuras históricas.">Straddling the northern boundary of Fallbrook, De Luz is defined by its large parcels, agricultural production, and historic structures.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Historic Structure Preservation" data-es="Preservación de Estructuras Históricas">Historic Structure Preservation</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• Structural timber assessment and reinforcement" data-es="• Evaluación y refuerzo de madera estructural">• Structural timber assessment and reinforcement</li>
+                            <li data-en="• Seismic retrofitting for historic structures" data-es="• Retrofitting sísmico para estructuras históricas">• Seismic retrofitting for historic structures</li>
+                            <li data-en="• Fire code compliance without losing character" data-es="• Cumplimiento del código de incendios sin perder carácter">• Fire code compliance without losing character</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Preservation Project" data-es="Proyecto de Preservación">Preservation Project</h3>
+                        <p data-en="A 12-acre avocado ranch renovation included converting a historic barn into a two-bedroom guest house with modern utilities, while maintaining agricultural exemptions." data-es="Una renovación de rancho de aguacate de 12 acres incluyó convertir un granero histórico en una casa de huéspedes de dos habitaciones con servicios modernos, mientras mantenía exenciones agrícolas.">A 12-acre avocado ranch renovation included converting a historic barn into a two-bedroom guest house with modern utilities, while maintaining agricultural exemptions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gird Valley Vineyard Homes Page -->
+    <div id="girdvalley" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://twodaysintemecula.com/wp-content/uploads/2025/03/MonserateWineryFountain.jpg" alt="Gird Valley Winery" class="section-image">
+                    <img src="https://cdn.listingphotos.sierrastatic.com/pics2x/v1746188314/68/68_SW25096334_01.jpg" alt="Gird Valley Home" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Gird Valley Vineyard Homes" data-es="Hogares de Viñedo Gird Valley">Gird Valley Vineyard Homes</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Located southeast of downtown Fallbrook, Gird Valley blends residential living with active vineyard culture." data-es="Ubicado al sureste del centro de Fallbrook, Gird Valley combina vida residencial con cultura activa de viñedos.">Located southeast of downtown Fallbrook, Gird Valley blends residential living with active vineyard culture.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Wine Country Architecture" data-es="Arquitectura del País del Vino">Wine Country Architecture</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• Natural stone and earth-tone materials" data-es="• Materiales de piedra natural y tonos tierra">• Natural stone and earth-tone materials</li>
+                            <li data-en="• Covered outdoor living spaces" data-es="• Espacios de vida al aire libre cubiertos">• Covered outdoor living spaces</li>
+                            <li data-en="• Wine storage and tasting areas" data-es="• Almacenamiento de vino y áreas de degustación">• Wine storage and tasting areas</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Vineyard Integration Project" data-es="Proyecto de Integración de Viñedo">Vineyard Integration Project</h3>
+                        <p data-en="A Gird Valley custom home included a 500-bottle wine cellar, a climate-controlled tasting lounge, and a stone-paved courtyard overlooking Merlot vines." data-es="Una casa personalizada en Gird Valley incluyó una bodega de 500 botellas, un salón de degustación con control de clima y un patio pavimentado con piedra con vista a vides Merlot.">A Gird Valley custom home included a 500-bottle wine cellar, a climate-controlled tasting lounge, and a stone-paved courtyard overlooking Merlot vines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Downtown Fallbrook Page -->
+    <div id="downtown" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://images1.loopnet.com/i2/gvzSjuA2L_iLiwlL2nKT4-g_wrSebQXZlNbbKo6Gvt0/112/image.jpg" alt="Downtown Fallbrook Commercial" class="section-image">
+                    <img src="https://www.fallbrookhistoricalsociety.org/wp-content/uploads/2018/04/fallbrook-Main-St.-Hwy-395.jpg" alt="Historic Main Street Fallbrook" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Downtown Fallbrook" data-es="Centro de Fallbrook">Downtown Fallbrook</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Downtown Fallbrook offers unique opportunities for mixed-use and infill development, combining the charm of historic architecture with modern amenities." data-es="El centro de Fallbrook ofrece oportunidades únicas para desarrollo de uso mixto y relleno, combinando el encanto de la arquitectura histórica con comodidades modernas.">Downtown Fallbrook offers unique opportunities for mixed-use and infill development, combining the charm of historic architecture with modern amenities.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Historic Preservation" data-es="Preservación Histórica">Historic Preservation</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• Façade preservation and restoration" data-es="• Preservación y restauración de fachadas">• Façade preservation and restoration</li>
+                            <li data-en="• Seismic retrofitting for historic structures" data-es="• Retrofitting sísmico para estructuras históricas">• Seismic retrofitting for historic structures</li>
+                            <li data-en="• ADA compliance integration" data-es="• Integración de cumplimiento ADA">• ADA compliance integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Historic Conversion Project" data-es="Proyecto de Conversión Histórica">Historic Conversion Project</h3>
+                        <p data-en="We renovated a 1940s downtown storefront into a live-work loft, preserving original brickwork and installing modern HVAC while maintaining the building's historic character." data-es="Renovamos una tienda del centro de los años 1940 en un loft de vida-trabajo, preservando el ladrillo original e instalando HVAC moderno mientras manteníamos el carácter histórico del edificio.">We renovated a 1940s downtown storefront into a live-work loft, preserving original brickwork and installing modern HVAC while maintaining the building's historic character.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Oak Park Area Page -->
+    <div id="liveoakpark" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://ssl.cdn-redfin.com/photo/45/bigphoto/094/SW25136094_3.jpg" alt="Live Oak Park Area Home" class="section-image">
+                    <img src="https://ssl.cdn-redfin.com/photo/45/bigphoto/035/SW22097035_2.jpg" alt="Live Oak Park Neighborhood" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Live Oak Park Area" data-es="Área de Live Oak Park">Live Oak Park Area</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Known for its family-friendly environment and park access, the Live Oak Park area requires design approaches that prioritize safety, functionality, and community integration." data-es="Conocida por su ambiente familiar y acceso al parque, el área de Live Oak Park requiere enfoques de diseño que priorizan seguridad, funcionalidad e integración comunitaria.">Known for its family-friendly environment and park access, the Live Oak Park area requires design approaches that prioritize safety, functionality, and community integration.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Community Integration" data-es="Integración Comunitaria">Community Integration</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• Family-oriented layouts and safety features" data-es="• Diseños orientados a la familia y características de seguridad">• Family-oriented layouts and safety features</li>
+                            <li data-en="• Outdoor spaces connected to park trails" data-es="• Espacios al aire libre conectados a senderos del parque">• Outdoor spaces connected to park trails</li>
+                            <li data-en="• School district proximity optimization" data-es="• Optimización de proximidad al distrito escolar">• School district proximity optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Family-Focused Renovation" data-es="Renovación Enfocada en la Familia">Family-Focused Renovation</h3>
+                        <p data-en="A full remodel included converting a garage into a multi-purpose family room while maintaining park access pathways and adding dedicated homework spaces." data-es="Una remodelación completa incluyó convertir un garaje en una sala familiar multiusos mientras mantenía senderos de acceso al parque y añadía espacios dedicados para tarea.">A full remodel included converting a garage into a multi-purpose family room while maintaining park access pathways and adding dedicated homework spaces.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bonsall-Adjacent Properties Page -->
+    <div id="bonsall" class="micropage pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="showPage('hub')" class="back-btn mb-8">
+                <i class="fas fa-arrow-left mr-2"></i>
+                <span data-en="Back to Hub" data-es="Volver al Centro">Back to Hub</span>
+            </button>
+
+            <div class="raised-box bg-white p-8">
+                <div class="dual-image-container mb-8">
+                    <img src="https://cdn.landsearch.com/listings/4JVxK/large/temecula-ca-140143148.jpg" alt="Bonsall Adjacent Estate" class="section-image">
+                    <img src="https://cdn.landsearch.com/listings/4M3xk/small/murrieta-ca-143933607.jpg" alt="Bonsall Equestrian Property" class="section-image">
+                </div>
+                
+                <h1 class="playfair text-4xl font-bold charcoal-text mb-6 playfair-shadow" data-en="Bonsall-Adjacent Properties" data-es="Propiedades Adyacentes a Bonsall">Bonsall-Adjacent Properties</h1>
+
+                <div class="inter text-gray-700 space-y-6 leading-relaxed">
+                    <p data-en="Bonsall's proximity brings both opportunity and jurisdictional complexity. Properties in ZIP 92003 may fall under both San Diego and Riverside County oversight." data-es="La proximidad de Bonsall trae tanto oportunidad como complejidad jurisdiccional. Las propiedades en el código postal 92003 pueden caer bajo la supervisión tanto del Condado de San Diego como de Riverside.">Bonsall's proximity brings both opportunity and jurisdictional complexity. Properties in ZIP 92003 may fall under both San Diego and Riverside County oversight.</p>
+
+                    <div class="highlight-box">
+                        <h3 class="playfair text-xl font-semibold charcoal-text mb-4 playfair-shadow" data-en="Cross-County Permitting" data-es="Permisos Inter-Condado">Cross-County Permitting</h3>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li data-en="• San Diego and Riverside County coordination" data-es="• Coordinación de los condados de San Diego y Riverside">• San Diego and Riverside County coordination</li>
+                            <li data-en="• Jurisdictional boundary mapping" data-es="• Mapeo de límites jurisdiccionales">• Jurisdictional boundary mapping</li>
+                            <li data-en="• Cross-county inspection scheduling" data-es="• Programación de inspección inter-condado">• Cross-county inspection scheduling</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-box">
+                        <h3 class="playfair text-xl font-semibold mb-4 playfair-shadow" data-en="Multi-Jurisdictional Project" data-es="Proyecto Multi-Jurisdiccional">Multi-Jurisdictional Project</h3>
+                        <p data-en="A cross-jurisdictional estate project included a Riverside County horse barn and a San Diego County main residence, requiring synchronized permitting." data-es="Un proyecto de finca inter-jurisdiccional incluyó un granero de caballos del Condado de Riverside y una residencia principal del Condado de San Diego, requiriendo permisos sincronizados.">A cross-jurisdictional estate project included a Riverside County horse barn and a San Diego County main residence, requiring synchronized permitting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navigation functionality
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.micropage');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+                // Scroll to top
+                window.scrollTo(0, 0);
+            }
+        }
+
+        // Language toggle functionality
+        function toggleLanguage(lang) {
+            const elements = document.querySelectorAll('[data-en], [data-es]');
+            elements.forEach(element => {
+                const text = element.getAttribute('data-' + lang);
+                if (text) {
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = text;
+                    } else {
+                        element.textContent = text;
+                    }
+                }
+            });
+
+            // Update active language button
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+        }
+
+        // Mobile menu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenuDropdown = document.getElementById('mobile-menu-dropdown');
+            
+            if (mobileMenuButton && mobileMenuDropdown) {
+                mobileMenuButton.addEventListener('click', function() {
+                    const isHidden = mobileMenuDropdown.classList.contains('hidden');
+                    mobileMenuDropdown.classList.toggle('hidden');
+                    this.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+                });
+            }
+
+            // Dropdown functionality
+            const dropdown = document.querySelector('.dropdown');
+            const dropdownMenu = document.querySelector('.dropdown-menu');
+
+            if (dropdown && dropdownMenu) {
+                const dropdownLink = dropdown.querySelector('a');
+                let isDropdownOpen = false;
+                
+                // Mouse events
+                dropdown.addEventListener('mouseenter', () => {
+                    dropdownMenu.style.display = 'block';
+                    dropdownLink.setAttribute('aria-expanded', 'true');
+                    isDropdownOpen = true;
+                });
+
+                dropdown.addEventListener('mouseleave', () => {
+                    dropdownMenu.style.display = 'none';
+                    dropdownLink.setAttribute('aria-expanded', 'false');
+                    isDropdownOpen = false;
+                });
+
+                // Click event for mobile/touch devices
+                dropdownLink.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768 || !isDropdownOpen) {
+                        e.preventDefault();
+                        if (dropdownMenu.style.display === 'block') {
+                            dropdownMenu.style.display = 'none';
+                            this.setAttribute('aria-expanded', 'false');
+                            isDropdownOpen = false;
+                        } else {
+                            dropdownMenu.style.display = 'block';
+                            this.setAttribute('aria-expanded', 'true');
+                            isDropdownOpen = true;
+                        }
+                    }
+                });
+
+                // Close dropdown when clicking dropdown menu items
+                const dropdownItems = dropdownMenu.querySelectorAll('a[role="menuitem"]');
+                dropdownItems.forEach(item => {
+                    item.addEventListener('click', () => {
+                        dropdownMenu.style.display = 'none';
+                        dropdownLink.setAttribute('aria-expanded', 'false');
+                        isDropdownOpen = false;
+                    });
+                });
+
+                // Close dropdown when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!dropdown.contains(e.target)) {
+                        dropdownMenu.style.display = 'none';
+                        dropdownLink.setAttribute('aria-expanded', 'false');
+                        isDropdownOpen = false;
+                    }
+                });
+            }
+
+            // Initialize language and show hub
+            toggleLanguage('en');
+            showPage('hub');
+        });
+    </script>
+</body>
+</html>
